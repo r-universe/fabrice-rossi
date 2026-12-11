@@ -8,3 +8,6 @@
 [submodule "mixvlmc"]
 	path = mixvlmc
 	url = https://github.com/fabrice-rossi/mixvlmc
+[submodule "yasomi"]
+	path = yasomi
+	url = https://github.com/fabrice-rossi/yasomi
